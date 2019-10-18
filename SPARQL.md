@@ -4,15 +4,15 @@ De woorden 'zwart' en 'wit' heb ik na te veel hits, uiteindelijk uit de query ge
 
 ## Query voor de 50 woorden in titel
 
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX dc: <http://purl.org/dc/elements/1.1/>
-PREFIX dct: <http://purl.org/dc/terms/>
-PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-PREFIX edm: <http://www.europeana.eu/schemas/edm/>
-PREFIX foaf: <http://xmlns.com/foaf/0.1/>
-SELECT * WHERE {
- ?cho dc:title ?title .
- OPTIONAL { ?cho dc:description ?desc .}
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX dc: <http://purl.org/dc/elements/1.1/> 
+PREFIX dct: <http://purl.org/dc/terms/> 
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#> 
+PREFIX edm: <http://www.europeana.eu/schemas/edm/> 
+PREFIX foaf: <http://xmlns.com/foaf/0.1/> 
+SELECT * WHERE { 
+ ?cho dc:title ?title . 
+ OPTIONAL { ?cho dc:description ?desc .} 
  FILTER (CONTAINS (?title, "Aboriginal") OR
          CONTAINS (?title, "Afkomst") OR
          CONTAINS (?desc, "Allochtoon") OR
@@ -75,15 +75,15 @@ SELECT * WHERE {
 
 ## Query voor de 50 woorden in description
 
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX dc: <http://purl.org/dc/elements/1.1/>
-PREFIX dct: <http://purl.org/dc/terms/>
-PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-PREFIX edm: <http://www.europeana.eu/schemas/edm/>
-PREFIX foaf: <http://xmlns.com/foaf/0.1/>
-SELECT * WHERE {
- ?cho dc:title ?desc .
- OPTIONAL { ?cho dc:description ?desc .}
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+PREFIX dc: <http://purl.org/dc/elements/1.1/> 
+PREFIX dct: <http://purl.org/dc/terms/> 
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#> 
+PREFIX edm: <http://www.europeana.eu/schemas/edm/> 
+PREFIX foaf: <http://xmlns.com/foaf/0.1/> 
+SELECT * WHERE { 
+ ?cho dc:title ?desc . 
+ OPTIONAL { ?cho dc:description ?desc .} 
  FILTER (CONTAINS (?desc, "Aboriginal") OR
          CONTAINS (?desc, "Afkomst") OR
          CONTAINS (?desc, "Allochtoon") OR
