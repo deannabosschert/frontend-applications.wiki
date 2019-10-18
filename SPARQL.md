@@ -4,7 +4,7 @@ De woorden 'zwart' en 'wit' heb ik na te veel hits, uiteindelijk uit de query ge
 
 ## Query voor de 50 woorden in titel
 
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+`PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
 PREFIX dc: <http://purl.org/dc/elements/1.1/> 
 PREFIX dct: <http://purl.org/dc/terms/> 
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#> 
@@ -72,10 +72,11 @@ SELECT * WHERE {
    		 CONTAINS (?title, "Zwart")
  )
 }
+`
 
 ## Query voor de 50 woorden in description
 
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+`PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
 PREFIX dc: <http://purl.org/dc/elements/1.1/> 
 PREFIX dct: <http://purl.org/dc/terms/> 
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#> 
@@ -141,3 +142,4 @@ SELECT * WHERE {
          CONTAINS (?desc, "Zigeuner")
  )
 }
+`
