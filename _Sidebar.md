@@ -1,4 +1,4 @@
-[Home](https://github.com/deannabosschert/functional-programming/wiki)
+[Home](https://github.com/deannabosschert/frontend-applications/wiki)
 
 ## Project
 * [Origineel concept](https://github.com/deannabosschert/frontend-applications/wiki/Concept)
