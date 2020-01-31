@@ -31,11 +31,11 @@ Dmv een .vue extension --> basically gebruik je vue om gewoon de losse component
 https://medium.com/js-dojo/getting-started-with-vuejs-for-web-and-native-285dc64f0f0d
 
 ### Pros
-* Very lightweight
-* The basics aren't super complicated
-* Independent components; less 'risk' to break EVERYTHING.
-* Lots of options and lots to learn about what to be able to do with it
+* Lichtgewicht; neemt geen gekke ruimte in en vertraagt je performance dan ook niet significant
+* De basis is niet supercomplex
+* Onafhankelijke componenten zorgen ervoor dat je gefocust blijft op 1 ding en minimaliseert het risico op 'alles is stuk MAAR WAAR HEB IK DAT GEDAAN'
+* Veel opties en ook veel mogelijkheid om uit te breiden
 
 ## Cons
-* Lots of options and lots to learn about what to be able to do with it
-* Not as many plugins as I expected
+* Veel opties en ook veel mogelijkheid om uit te breiden (continu achter nieuwe dingen komen)
+* Niet zo'n gigantisch aanbod aan plugins
