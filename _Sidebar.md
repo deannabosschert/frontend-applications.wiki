@@ -1,8 +1,8 @@
 [Home](https://github.com/deannabosschert/functional-programming/wiki)
 
 ## Project
-* [Origineel concept](https://github.com/deannabosschert/functional-programming/wiki/Concept)
-* [Uiteindelijk concept](https://github.com/deannabosschert/functional-programming/wiki/Concept_V1)
+* [Origineel concept](https://github.com/deannabosschert/frontend-applications/wiki/Concept)
+* [Uiteindelijk concept](https://github.com/deannabosschert/frontend-applications/wiki/Concept_V1)
 
 ## Logboek
 * [Procesverslag](https://github.com/deannabosschert/frontend-applications/wiki/procesverslag)
