@@ -1,10 +1,42 @@
 # Query's
-Hieronder de query's waarmee ik de JSON-files heb geëxtract.
+Hieronder de queries behorende bij het huidige concept en concept_v1.
+
+## Huidig concept
+### Fotografiecollectie Indonesië.
+Binnen de componenten wordt deze query opgedeeld naar de inhoud (foto's/dia's/negatieven/kleurbeelden)
+
+ ```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+           PREFIX dc: <http://purl.org/dc/elements/1.1/>
+           PREFIX dct: <http://purl.org/dc/terms/>
+           PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+           PREFIX edm: <http://www.europeana.eu/schemas/edm/>
+           PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+
+           SELECT ?cho ?title ?location ?type ?img
+           WHERE {
+          	<https://hdl.handle.net/20.500.11840/termmaster7745> skos:narrower* ?place .
+          	?place skos:prefLabel ?location .
+       	    VALUES ?type { "Foto" "foto" "Negatief" "negatief" "Glasnegatief" "glasnegatief" "Dia" "dia" "Kleurendia" "kleurendia" "Lichtbeeld" "lichtbeeld"}
+          	?cho dct:spatial ?place ;
+            dc:type ?type ;
+            dc:title ?title .
+            ?cho edm:isShownBy ?img .
+          	FILTER langMatches(lang(?title), "ned")
+          }
+            LIMIT 30
+```
+           
+
+
+
+## Query van origineel concept (v1)
 De woorden 'zwart' en 'wit' heb ik na te veel hits, uiteindelijk uit de query gelaten. 
+### Query voor de 50 woorden in titel
 
-## Query voor de 50 woorden in titel
-
-`PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+```
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
 PREFIX dc: <http://purl.org/dc/elements/1.1/> 
 PREFIX dct: <http://purl.org/dc/terms/> 
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#> 
@@ -72,11 +104,11 @@ SELECT * WHERE {
    		 CONTAINS (?title, "Zwart")
  )
 }
-`
+```
 
-## Query voor de 50 woorden in description
+### Query voor de 50 woorden in description
 
-`PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+```PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
 PREFIX dc: <http://purl.org/dc/elements/1.1/> 
 PREFIX dct: <http://purl.org/dc/terms/> 
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#> 
@@ -142,4 +174,4 @@ SELECT * WHERE {
          CONTAINS (?desc, "Zigeuner")
  )
 }
-`
+```
