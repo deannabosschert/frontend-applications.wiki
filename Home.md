@@ -2,9 +2,9 @@ In deze wiki kun je het volgende vinden:
 
 ## Het concept
 Mijn concept voor dit project beschreven en uitgewerkt.
-* [Origineel concept](https://github.com/deannabosschert/functional-programming/wiki/Concept)
+* [Origineel concept](https://github.com/deannabosschert/frontend-applications/wiki/Concept)
 Uiteindelijk niet gebruikt ivm problemen met de SPARQL-queries.
-* [Uiteindelijk concept](https://github.com/deannabosschert/functional-programming/wiki/Concept_V1)
+* [Uiteindelijk concept](https://github.com/deannabosschert/frontend-applications/wiki/Concept_V1)
 Ik wilde verder met het daadwerkelijke leerdoel dit project dus koos voor een simpeler concept.
 
 ## Procesverslag
