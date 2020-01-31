@@ -33,14 +33,19 @@ Het is vanaf hier vanwege ziekte niet meer gelukt het consistent bij te houden q
 Ik heb gekeken naar een korte tutorial op Medium (zie bronnen in readme) en ben hierna direct een geheel nieuwe applicatie gestart volgens het ‘hello world’-principe. Ik leer vrij langzaam en moet/wil eerst alles dmv een soort playground uitzoeken qua hoe alles werkt. 
 
 Vervolgens ben ik ook maar weer gaan werken in branches en ‘duidelijke’ commits; tijdens project Pointer is mij dit erg goed bevallen en het is best fijn om eindelijk (tamelijk) logische workflow te hebben.
-Hierna heb ik de applicatie direct automatisch laten deployen op master op Netlify zodat ik mij daar geen zorgen meer om hoefde te maken (en het checkt ook gelijk op conflicten ;)
+Hierna heb ik de applicatie direct automatisch laten deployen op master op Netlify zodat ik mij daar geen zorgen meer om hoefde te maken (en het checkt ook gelijk op conflicten ;) Hierbij heb ik ook gelijk m’n mappenstructuur bepaald; verdeeld in pages en componenten.
 
 Next up; de data inladen. Ik heb eerst de data geprobeerd te extracten vanuit m’n query van mijn eerste concept maar na een volle twee dagen aan drama daarmee, heb ik er toch maar voor gekozen om een ‘standaardquery’ te gebruiken zodat ik verder kon met waar de opdracht daadwerkelijk over gaat: het leren werken met een framework. Ik kan het niet vaak genoeg zeggen maar ik heb echt een **** aan vastlopen op irrelevante dingen. Voortaan stel ik hier dan ook een tijdslimiet voor zodat ik niet koppig blijf hangen omdat ik ‘t maar wil oplossen.
 
-Data inladen middels de loadData-function (gebaseerd op Laurens’ code; thanks!!) ging gelukkig wel vrij snel aangezien ik die al uitvoerig getest had hiervoor.
+Data inladen middels de loadData-function (gebaseerd op Laurens’ code; thanks!!) ging gelukkig wel vrij snel aangezien ik die al uitvoerig getest had tijdens functional programming. Zelfde geldt voor het cleanen van de data middels m’n prettifyArray-functie (is er tenminste nog _iets_ functional..).
 
-Query in apart bestand deed ruk
+Ik wilde de query heel graag middels een import inladen, maar op een of andere manier pakte ie die file maar niet dus heb ik besloten om dit maar in de component zelf te laten staan. (later heb ik nog 4x geprobeerd het alsnog te doen, maar werkte nog steeds niet). Prioriteiten. Denk dat ik het mss toch maar als een module moet inladen.
 
+Hierna heb ik het eerste component uitgewerkt en een toggle toegevoegd waarmee ik de verschillende categories kan tonen. Deze had ik al alvorens ik met dit nieuwe concept begon, gemaakt (zie studieplan..) en werkte gelukkig prima.
+
+Vervolgens wilde ik routing toevoegen; bleek minder makkelijk te zijn dan ik dacht maar is toch gelukt. Deels dan, want het is niet gelukt om dit op mijn toggle/selectedcomponent toe te passen ondanks dat ik ze als children van “/“ heb toegevoegd nog. Daarom heb ik een ‘info’-pagina gemaakt; zo kon ik het wel toepassen.
+
+Ik heb nog geprobeerd om de categories meer functional te maken maar aangezien het niet lukte om de queries vanuit een apart bestand in te laden, heb ik dit tot aan dat punt maar functional gemaakt. Zodra ik ze wel kan inladen, hoef ik in principe alleen nog maar een `category.vue` te hebben en category=“lichtbeelden” mee te geven zodat alles rendert.
 
 Application of subject matter
 
