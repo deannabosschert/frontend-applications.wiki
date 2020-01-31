@@ -16,4 +16,5 @@ Niet geheel verrassend maar mijn code is nou niet bepaald een technisch hoogstan
 Ik heb daarnaast heel hard m'n best gedaan om zelf wat meer gewend te raken aan het gebruik van branches voor elke feature zodat ik minder 20 dingen tegelijk aan t doen ben en de kans significant kleiner is dat ik niet meer weet na welke commit ik m'n project stuk heb gemaakt.
 
 # Progress
-Ik vind dit een lastige aangezien ik er ten opzichte van vorig jaar al echt superhard op vooruit ben gegaan; ik ben beter in staat om te weten waar ik moet beginnnen, 
+Ik vind dit een lastige aangezien ik er ten opzichte van vorig jaar al echt superhard op vooruit ben gegaan; ik ben beter in staat om te weten waar ik moet beginnen, hoe ik m'n workflow kan structureren en ik heb überhaupt geleerd op technisch gebied probleemoplossend te leren werken.
+Helaas is m'n niveau feitelijk gezien niet hetzelfde als een andere vierdejaars en kom ik dan ook op wat 'mindere' momenten in een soort tweestrijd terecht betreft 'of ik dit wel moet doen/kan' maar het blijkt dat 'fake it till u make it' echt wonderen verricht voor m'n capaciteiten en dan gaat het weer dikke prima. Ik probeer dit dan ook vol te blijven houden en op dezelfde voet als de afgelopen paar weken door te gaan; met stijgende lijn. Ik kan nerdy gesprekken nu ook verrassend prima volgen en in meepraten #vindikleuk.
