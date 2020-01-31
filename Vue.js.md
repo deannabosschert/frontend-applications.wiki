@@ -23,7 +23,6 @@ Rendert data naar de DOM.
 Gebruikt single file components om je app te bouwen waardoor bepaalde componenten of functionaliteiten van een pagina onafhankelijk blijven en bij veelvuldig gebruik op een webpagina niet telkens hoeven te worden herlaad.
 
 
-
 ### Where do we use it?
 In een NodeJS-omgeving.
 
@@ -31,11 +30,12 @@ In een NodeJS-omgeving.
 Dmv een .vue extension --> basically gebruik je vue om gewoon de losse componenten te kunnen importen.
 https://medium.com/js-dojo/getting-started-with-vuejs-for-web-and-native-285dc64f0f0d
 
-1. Link je vue-script vlak voor </body>.
-2. Voeg de vue-componenten toe aan je body
-3.- follow rest of the tutorial
+### Pros
+* Very lightweight
+* The basics aren't super complicated
+* Independent components; less 'risk' to break EVERYTHING.
+* Lots of options and lots to learn about what to be able to do with it
 
-
-
-### Mini example
-even testen met een nieuwe repo
+## Cons
+* Lots of options and lots to learn about what to be able to do with it
+* Not as many plugins as I expected
