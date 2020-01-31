@@ -5,7 +5,7 @@
 * [Uiteindelijk concept](https://github.com/deannabosschert/frontend-applications/wiki/Concept_V1)
 
 ## Logboek
-* [Procesverslag](https://github.com/deannabosschert/frontend-applications/wiki/procesverslag)
+* [Procesverslag](https://github.com/deannabosschert/frontend-applications/wiki/logboek)
 
 ## Documentatie
 * [VUE.JS](https://github.com/deannabosschert/frontend-applications/wiki/Vue.js)
