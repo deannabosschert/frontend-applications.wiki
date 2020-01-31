@@ -11,5 +11,9 @@ Routing heb ik toegevoegd, maar alleen echt toegepast op de info-pagina. Verder 
 Ik heb m'n code zelfstandig bij elkaar geraapt (helaas, rip vooral voor SPARQL) en er vanaf het begin zo veel mogelijk structuur aan geprobeerd te brengen. Gaandeweg merkte ik steeds weer dat m'n initial structuur natuurlijk gewoon bagger is en ben ik 20 uur bezig met refactoren maar heb ik in ieder genoeg geleerd om te zeggen wát er ruk is en anders moet/kan. Moet natuurlijk gewoon netjes in aparte files zoals ik ook gepland had maar ivm MVP staat het nog op de 'TO DO'. Het fijnste van frameworks (in ieder geval Vue) vind ik zelf dat je de verschillende features veel makkelijker gescheiden kunt houden, ze ook veel gemakkelijker te hergebruiken zijn en dat het je performance natuurlijk upt. Scheelt wel als je niet bij elke input/change een volledige pagina hoeft te herladen.
 
 # Quality
+Niet geheel verrassend maar mijn code is nou niet bepaald een technisch hoogstandje. Ik probeer tegenwoordig te gaan voor 'eerst focusen op dat het werkt, daarna refactoren' in plaats van extreem lang bezig te zijn met hetzelfde stukje code. Maar afgezien daarvan weet ik tegenwoordig gelukkig wel wanneer ik iets aan het typen ben dat er gewoon lelijk uitziet en veels te omslachtig/uitgebreid is, en hoe ik dit anders wil zien.
+
+Ik heb daarnaast heel hard m'n best gedaan om zelf wat meer gewend te raken aan het gebruik van branches voor elke feature zodat ik minder 20 dingen tegelijk aan t doen ben en de kans significant kleiner is dat ik niet meer weet na welke commit ik m'n project stuk heb gemaakt.
 
 # Progress
+Ik vind dit een lastige aangezien ik er ten opzichte van vorig jaar al echt superhard op vooruit ben gegaan; ik ben beter in staat om te weten waar ik moet beginnnen, 
